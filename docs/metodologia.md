@@ -761,7 +761,7 @@ Links Importantes
 Protótipo no Figma
 https://www.figma.com/design/a8cbMIpX5I6J0QIRnE5Cs8/Nexus-Interface-Web?node-id=0-1&t=LiWXSxWr63rcZyUy-1 
 Link para o nosso Repositório no GitHub
-https://github.com/belkiss-lino/nexus 
+https://github.com/PedroSanchesGodoyAgatti/Nexus 
 Nosso Drive Compartilhado dedicado ao Projeto
 https://drive.google.com/drive/folders/1No_2WkfbyOqm55C0GkzCAxVk6XqCPPZH
 Nossa documentação Final
