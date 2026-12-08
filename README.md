@@ -159,7 +159,7 @@ A privacidade é parte do produto. O texto analisado é enviado ao servidor no p
 
 ## Materiais do projeto
 
-- [Repositório do site]([https://github.com/belkiss-lino/nexus](https://github.com/PedroSanchesGodoyAgatti/Nexus))
+- [Repositório do site]([https://github.com/PedroSanchesGodoyAgatti/Nexus))
 - [Pasta de documentação no Google Drive](https://drive.google.com/drive/folders/1No_2WkfbyOqm55C0GkzCAxVk6XqCPPZH?usp=drive_link)
 - [Apresentação e materiais finais](https://drive.google.com/drive/folders/1M0WRppKxx7cKUNcgEIrfjvUhrDHZlltd?usp=sharing)
 
