@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# IDEs e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Datasets e modelos grandes
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.joblib
+*.pkl
+*.h5
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Arquivos compactados
+*.zip
+*.rar
+*.7z
